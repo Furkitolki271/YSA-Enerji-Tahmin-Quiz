@@ -1,0 +1,22 @@
+{
+  "metrikler": {
+    "MSE modeli": {
+      "MSE": 1.4482,
+      "MAE": 0.947,
+      "RMSE": 1.2034,
+      "R2": 0.9768
+    },
+    "MAE modeli": {
+      "MSE": 1.0131,
+      "MAE": 0.8049,
+      "RMSE": 1.0065,
+      "R2": 0.9838
+    }
+  },
+  "en_iyi": "MAE modeli",
+  "senaryolar": {
+    "Tek kişilik ev, ılık gün": 7.1,
+    "4 kişilik aile, kış günü": 18.81,
+    "Kalabalık ev, sıcak yaz günü": 31.86
+  }
+}
